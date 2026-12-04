@@ -13,4 +13,7 @@ public class Maintenance {
     @Column(nullable = false) private LocalDate dateDebut;
     private LocalDate dateFin;
     @Column(length = 255) private String description;
+
+    @ManyToOne
+    Vehicule vehicule;
 }
